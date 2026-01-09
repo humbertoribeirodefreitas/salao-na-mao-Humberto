@@ -14,7 +14,7 @@
   "dependencies": {
     "@fast-csv/format": "^4.3.5",
     "aws-sdk": "^2.884.0",
-    "axios": "^0.21.0",
+    "axios": "^0.30.2",
     "body-parser": "^1.19.0",
     "bull": "^3.13.0",
     "bull-board": "^0.7.0",
@@ -31,11 +31,11 @@
     "helmet": "^3.22.0",
     "lodash": "^4.17.21",
     "moment": "^2.29.1",
-    "mongoose": "^5.9.7",
+    "mongoose": "^6.13.6",
     "morgan": "^1.10.0",
     "node-filter-async": "^2.0.0",
     "rate-limit-redis": "^2.0.0",
-    "redis": "^3.0.2",
+    "redis": "^5.10.0",
     "turf": "^3.0.14",
     "underscore": "^1.11.0",
     "utf8": "^3.0.0"
